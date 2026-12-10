@@ -64,7 +64,7 @@ super-stock-trading-skill/
 ├── references/                       # 参考注册表与详细文档
 │   ├── skills_registry.json          # 137 个 Skill 注册表（name/category/tier/data_source/trigger）
 │   ├── experts_registry.json         # 31 位数字人专家注册表（role/research_area/priority）
-│   ├── short_line_mastery.md         # 《短线金手》七册实战战法知识库（v1.1.0 新增）
+│   ├── short_line_mastery.md         # 《短线金手》七册实战战法知识库（v1.1.0 新增）；另有 v1.2.0 三书精华知识库
 │   ├── daily_workflow.md             # 盘前/盘中/盘后/周末/月度/事件驱动六阶段工作流
 │   ├── risk_rules.md                 # 7 条风控规则详表（触发条件/执行动作/关联 Skill）
 │   └── wealth_reports/               # 3 份 2026 全球财富报告（莱坊/瑞银/BCG）
