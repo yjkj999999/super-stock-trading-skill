@@ -1,6 +1,6 @@
 {
   "_comment": "超级股票操盘 Skill —— 31 位数字人专家注册表。每位专家包含 name / skill_name / role / research_area / trigger_scenarios / priority(high/mid/low)。专家之间通过编排层进行圆桌讨论，输出可被风控闸门校验的结论。v1.1.0 新增「短线战术派」（吴国平、陈旭、王炳洁、曹芝烨、杨涛），沉淀自《短线金手》七册实战战法。",
-  "version": "1.2.0",
+  "version": "1.3.1",
   "total": 31,
   "schools": [
     {

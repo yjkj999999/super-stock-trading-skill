@@ -50,7 +50,7 @@ Mitigation: Follow the scan guidance and review the installation steps and fetch
 
 ## Skill Version(s):
 
-1.2.0 (source: SKILL.md frontmatter, ClawHub release metadata)
+1.3.1 (source: SKILL.md frontmatter, ClawHub release metadata)
 
 ## Ethical Considerations:
 
